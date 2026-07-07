@@ -79,9 +79,8 @@ I'm a full-stack developer focused on building applications that solve real prob
 ### 📫 Let's Connect
 
 <p align="left">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">LinkedIn</a> ·
-  <a href="mailto:YOUR-EMAIL@example.com">Email</a> ·
-  <a href="https://YOUR-PORTFOLIO-LINK.com" target="_blank">Portfolio</a>
+  <a href="[https://www.linkedin.com/in/astha-shukla-6ba6ab362/]" target="_blank">LinkedIn</a> ·
+  <a href="mailto:shuklaastha17@gmail.com">Email</a> ·
 </p>
 
 <p align="center"><i>Open to full-stack developer opportunities 🚀</i></p>
