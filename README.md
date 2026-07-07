@@ -2,8 +2,8 @@
 <h3 align="center">Full-Stack Developer | Building real-world web applications end-to-end</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/[YOUR-LINKEDIN](https://www.linkedin.com/in/astha-shukla-6ba6ab362/)"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/astha-shukla-6ba6ab362/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:shuklaastha17@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://YOUR-PORTFOLIO-LINK.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 </p>
 
@@ -16,7 +16,7 @@ I'm a full-stack developer focused on building applications that solve real prob
 - 🔭 Currently building: full-stack projects covering e-commerce, marketplaces, and dashboards
 - 🌱 Currently learning: system design & scalable backend architecture
 - 💬 Ask me about: React, Node.js, REST APIs, databases, payment integrations
-- 📫 Reach me: YOUR-EMAIL@example.com
+- 📫 Reach me: shuklaastha17@gmail.com
 - ⚡ Fun fact: built a job board while job hunting
 
 ---
@@ -79,8 +79,9 @@ I'm a full-stack developer focused on building applications that solve real prob
 ### 📫 Let's Connect
 
 <p align="left">
-  <a href="[https://www.linkedin.com/in/astha-shukla-6ba6ab362/]" target="_blank">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/astha-shukla-6ba6ab362/" target="_blank">LinkedIn</a> ·
   <a href="mailto:shuklaastha17@gmail.com">Email</a> ·
+  <a href="https://YOUR-PORTFOLIO-LINK.com" target="_blank">Portfolio</a>
 </p>
 
 <p align="center"><i>Open to full-stack developer opportunities 🚀</i></p>
